@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hogwarts English Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="magic-bg" id="magicBg"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header>
+    <div class="logo">⚡ HOGWARTS</div>
+    <nav>
+      <button class="nav-btn active" data-page="home">Home</button>
+      <button class="nav-btn" data-page="vocabulary">Vocabulary</button>
+      <button class="nav-btn" data-page="quiz">Movie Quiz</button>
+      <button class="nav-btn" data-page="spells">Spells</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="page active">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="small-title">WELCOME TO THE WIZARDING WORLD</p>
+          <h1>HOGWARTS<br><span>ENGLISH ACADEMY</span></h1>
+          <p class="hero-text">
+            Learn English through the magical world of Harry Potter.
+            Discover new words, test your knowledge and become a master!
+          </p>
+          <button class="magic-button" data-go="vocabulary">
+            START YOUR JOURNEY ✨
+          </button>
+        </div>
+        <div class="hero-symbol">⚡</div>
+      </div>
+
+      <div class="section-heading">
+        <p>YOUR MAGICAL CLASSROOM</p>
+        <h2>Choose Your Adventure</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card" data-go="vocabulary">
+          <div class="feature-icon">📖</div>
+          <h3>Vocabulary</h3>
+          <p>Learn English words with Tajik translations.</p>
+          <span>START LEARNING →</span>
+        </div>
+
+        <div class="feature-card" data-go="quiz">
+          <div class="feature-icon">🧙</div>
+          <h3>Movie Quiz</h3>
+          <p>Test your knowledge about Harry Potter.</p>
+          <span>TAKE THE QUIZ →</span>
+        </div>
+
+        <div class="feature-card" data-go="spells">
+          <div class="feature-icon">✨</div>
+          <h3>Magic Spells</h3>
+          <p>Discover famous spells and their meanings.</p>
+          <span>DISCOVER →</span>
+        </div>
+      </div>
+
+      <div class="progress-panel">
+        <h3>Your Learning Progress</h3>
+        <p>Words learned: <strong id="homeWords">0</strong></p>
+        <p>Quiz best score: <strong id="homeScore">0</strong></p>
+        <div class="progress-track">
+          <div id="homeProgress" class="progress-fill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOCABULARY -->
+    <section id="vocabulary" class="page">
+      <div class="section-heading">
+        <p>LEARN NEW WORDS</p>
+        <h2>Magical Vocabulary</h2>
+        <p>Choose your English level</p>
+      </div>
+
+      <div class="level-buttons">
+        <button class="level-btn selected" data-level="beginner">Beginner</button>
+        <button class="level-btn" data-level="elementary">Elementary</button>
+        <button class="level-btn" data-level="pre">Pre-Intermediate</button>
+        <button class="level-btn" data-level="intermediate">Intermediate</button>
+      </div>
+
+      <div class="word-card" id="wordCard">
+        <p class="word-number" id="wordNumber">WORD 1</p>
+        <h2 id="englishWord">Wizard</h2>
+        <p class="word-hint" id="wordHint">Tap to reveal translation</p>
+        <div class="translation" id="translation">Ҷодугар</div>
+        <p class="example" id="wordExample">Example: Harry is a young wizard.</p>
+        <div class="word-actions">
+          <button class="secondary-button" id="revealBtn">Show translation</button>
+          <button class="magic-button" id="nextWord">Next word →</button>
+        </div>
+      </div>
+
+      <p class="learned-info">Words learned: <strong id="learnedCount">0</strong></p>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="page">
+      <div class="section-heading">
+        <p>TEST YOUR KNOWLEDGE</p>
+        <h2>Harry Potter Movie Quiz</h2>
+        <p>10 questions from the magical world!</p>
+      </div>
+
+      <div class="quiz-card" id="quizCard">
+        <div class="quiz-top">
+          <span id="questionNumber">QUESTION 1 / 10</span>
+          <span id="quizScore">Score: 0</span>
+        </div>
+
+        <div class="quiz-progress">
+          <div id="quizProgress"></div>
+        </div>
+
+        <h2 id="questionText">Loading question...</h2>
+
+        <div class="answers" id="answers"></div>
+
+        <p id="quizFeedback"></p>
+        <button class="magic-button hidden" id="nextQuestion">NEXT QUESTION →</button>
+      </div>
+
+      <div id="quizResult" class="quiz-result hidden">
+        <div class="result-icon">🏆</div>
+        <h2>Quiz Completed!</h2>
+        <p id="resultText"></p>
+        <button class="magic-button" id="restartQuiz">PLAY AGAIN</button>
+      </div>
+    </section>
+
+    <!-- SPELLS -->
+    <section id="spells" class="page">
+      <div class="section-heading">
+        <p>THE ART OF MAGIC</p>
+        <h2>Famous Magic Spells</h2>
+        <p>Learn the meanings of spells from the movies.</p>
+      </div>
+
+      <div class="spells-grid" id="spellsGrid"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>⚡ HOGWARTS ENGLISH ACADEMY</p>
+    <span>Where English meets magic.</span>
+  </footer>
+
+  <div class="spell-flash" id="spellFlash"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
