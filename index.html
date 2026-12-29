@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hogwarts English Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <header>
+    <a class="logo" href="#home"><b>H</b><span>HOGWARTS<small>ENGLISH ACADEMY</small></span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#quiz">Movie Quiz</a>
+      <a href="#magic">Magical Words</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page">
+      <div>
+        <p class="eyebrow">✦ WELCOME TO THE WIZARDING WORLD ✦</p>
+        <h1>LEARN<br>ENGLISH<br><em>LIKE A WIZARD.</em></h1>
+        <p class="lead">Discover the magic of English language. Learn new vocabulary, explore magical objects and challenge yourself with exciting movie quizzes.</p>
+        <div class="actions">
+          <a class="btn gold" href="#vocabulary">Start Learning ↗</a>
+          <a class="btn" href="#quiz">Take the Quiz</a>
+        </div>
+        <div class="stats">
+          <div><b>60</b>English Words</div>
+          <div><b>02</b>Learning Levels</div>
+          <div><b>10</b>Movie Questions</div>
+        </div>
+      </div>
+      <figure>
+        <div class="picture">
+          <!-- Surati khudata ba nomi castle.jpg dar hamin papka mon -->
+          <img src="castle.jpg" alt="Magic castle" onerror="this.remove()">
+          <i style="top:12%;right:11%">✧</i><i style="top:50%;right:1%">✧</i><i style="bottom:14%;left:4%">✦</i>
+        </div>
+        <figcaption>THE WIZARDING WORLD<b>IS WAITING FOR YOU</b></figcaption>
+      </figure>
+    </section>
+
+    <section id="vocabulary" class="page">
+      <div id="choose">
+        <p class="eyebrow">BUILD YOUR ENGLISH POWER</p>
+        <h2 class="title">Choose Your <em>Level.</em></h2>
+        <p class="sub">Learn new words and discover their meanings.</p>
+        <div class="levels">
+          <button class="level" data-level="beginner"><span class="icon">📘</span><small>LEVEL 01</small><strong>Beginner</strong><span>Start your journey with easy and useful English words.</span><i>30 WORDS<b>Explore Words ↗</b></i></button>
+          <button class="level" data-level="elementary"><span class="icon">📚</span><small>LEVEL 02</small><strong>Elementary</strong><span>Improve your vocabulary with more interesting words.</span><i>30 WORDS<b>Explore Words ↗</b></i></button>
+        </div>
+      </div>
+      <div id="study" class="hidden">
+        <div class="actions center">
+          <button class="btn" id="backBtn">← Levels</button>
+        </div>
+        <p id="vCount" class="tag"></p>
+        <p id="vWord"></p>
+        <div id="options"></div>
+        <p id="vMessage" class="message"></p>
+      </div>
+    </section>
+
+    <section id="quiz" class="page">
+      <h2>Movie Quiz</h2>
+      <h3 id="qTitle"></h3>
+      <div id="answers"></div>
+      <p id="qMessage" class="message"></p>
+    </section>
+
+    <section id="magic" class="page">
+      <h2>Magical Words</h2>
+      <div id="objects"></div>
+      <h2 class="game">Matching Game</h2>
+      <h3 id="mTitle"></h3>
+      <div id="mBoard" class="board"></div>
+      <p id="mMessage" class="message"></p>
+      <button class="btn gold" id="newGame">New Game</button>
+    </section>
+  </main>
+
+  <footer><p>✦ HOGWARTS ENGLISH ACADEMY ✦</p><small>Where English meets magic.</small></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
